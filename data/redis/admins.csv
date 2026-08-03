@@ -1,0 +1,6 @@
+user_id,name,role,scopes,can_view_all_merchants
+AGT-01,Riya Menon,SUPPORT_AGENT,"['txn:read', 'ticket:read', 'ticket:write']",True
+AGT-02,Karan Shah,SUPPORT_AGENT,"['txn:read', 'ticket:read', 'ticket:write']",True
+AGT-03,Neha Gupta,SUPPORT_LEAD,"['txn:read', 'ticket:read', 'ticket:write', 'dispute:read']",True
+ADM-01,Vikram Rao,ADMIN,"['txn:read', 'ticket:read', 'ticket:write', 'dispute:read', 'ledger:read']",True
+FIN-01,Anita Desai,FINANCE,"['txn:read', 'ledger:read']",True

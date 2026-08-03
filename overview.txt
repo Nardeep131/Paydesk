@@ -1,0 +1,189 @@
+========================================================================
+                      PAYDESK PROJECT FILE OVERVIEW
+========================================================================
+
+This document provides a comprehensive explanation of every file in the 
+PayDesk codebase, grouped by directory.
+
+------------------------------------------------------------------------
+1. ROOT DIRECTORY
+------------------------------------------------------------------------
+* .env
+  Stores local environment configuration variables (database credentials, 
+  ports, Ollama host URL, and model details).
+  
+* .env.example
+  Template file showing the environment variables required by the system.
+  
+* README.md
+  The main project documentation detailing the system requirements, installation 
+  steps, database seeding, server execution instructions, and test running commands.
+  
+* conftest.py
+  A pytest configuration file that sets up default path environment additions 
+  and shared fixtures for automated unit testing.
+  
+* docker-compose.yml
+  Docker Compose configuration mapping out three services (Redis, MongoDB, 
+  and PostgreSQL) with their active container networks and persistent volumes.
+  
+* requirements.txt
+  Lists all Python packages and libraries with specific version bounds needed 
+  to run both the client and MCP server.
+  
+* test_db.py
+  A simple script to test connection status and reachability of MongoDB, Redis, 
+  and PostgreSQL to ensure databases are responsive.
+  
+* test_project.py
+  The interactive terminal-based testing client. Runs the agent reasoning loop 
+  via Ollama (gemma4), validates user logins, intercepts security injections, 
+  checks caller scopes, and executes backend server tools.
+  
+* project_test.log
+  Log file storing log outputs during testing client runs.
+
+------------------------------------------------------------------------
+2. MCP SERVER (`mcp_server/`)
+------------------------------------------------------------------------
+* mcp_server/audit.py
+  Contains functions for audit logging. Traces tool execution times, caller IDs, 
+  correlation IDs, and status outputs to ensure auditability.
+  
+* mcp_server/auth.py
+  Maintains the AuthManager class which handles role authentication and verifies 
+  if a caller's scope (retrieved from Redis) permits access to requested merchant IDs.
+  
+* mcp_server/config.py
+  Loads and parses configuration variables from environment or default settings, 
+  providing validated database strings, hosts, and credentials.
+  
+* mcp_server/joins.py
+  Executes application-level database joins linking PostgreSQL ledger records, 
+  MongoDB transaction collections, and Redis profiles into a single response.
+  
+* mcp_server/schemas.py
+  Defines Pydantic response models representing transaction outputs, merchant 
+  summaries, and ledger balance queries.
+  
+* mcp_server/server.py
+  The main entry point of the FastMCP server. Registers all standard system 
+  tools, handles initialization parameters, and routes agent requests to their 
+  respective database handlers.
+
+------------------------------------------------------------------------
+3. MCP SERVER DATABASE CONNECTORS (`mcp_server/database/`)
+------------------------------------------------------------------------
+* mcp_server/database/mongo_client.py
+  Initializes the MongoClient, sets collections (transactions, tickets, 
+  disputes), and applies safety query limits.
+  
+* mcp_server/database/postgres_client.py
+  Manages connection pool logic for PostgreSQL, handling parameterized queries 
+  and safely returning structured database rows.
+  
+* mcp_server/database/redis_client.py
+  Manages connection handles to Redis. Exposes profile getters, session 
+  verifications, and caller scope retrieval.
+
+------------------------------------------------------------------------
+4. MCP SERVER SECURITY CONTROLS (`mcp_server/security/`)
+------------------------------------------------------------------------
+* mcp_server/security/__init__.py
+  Module initialization file.
+  
+* mcp_server/security/redaction.py
+  Contains text parsing algorithms that identify and scrub Personally Identifiable 
+  Information (PII) such as phone numbers, emails, and credit cards using regex.
+
+------------------------------------------------------------------------
+5. MCP SERVER BUSINESS SERVICES (`mcp_server/services/`)
+------------------------------------------------------------------------
+* mcp_server/services/__init__.py
+  Module initialization file.
+  
+* mcp_server/services/cache_service.py
+  Implements Redis-backed caching with custom Time-To-Live (TTL) controls to 
+  avoid duplicate database queries.
+  
+* mcp_server/services/ledger_integrity.py
+  Uses Python's Decimal library to query PostgreSQL ledger rows and audit whether 
+  total DEBIT matches total CREDIT, identifying mismatched values, duplicates, or 
+  missing entries.
+  
+* mcp_server/services/memory_service.py
+  Implements Redis conversation storage allowing the AI agent to persist 
+  historical context across multiple turns using custom session keys.
+
+------------------------------------------------------------------------
+6. MCP SERVER TOOL REGISTRATION (`mcp_server/tools/`)
+------------------------------------------------------------------------
+* mcp_server/tools/identity_tools.py
+  Defines merchant profile, status, and directory information tools registered 
+  to the MCP server.
+  
+* mcp_server/tools/ledger_tools.py
+  Defines ledger checking and integrity auditing tools registered to the MCP server.
+  
+* mcp_server/tools/transaction_tools.py
+  Defines transaction state, dispute lookup, and status tools registered to the 
+  MCP server.
+
+------------------------------------------------------------------------
+7. DATABASE SCRIPTS (`scripts/`)
+------------------------------------------------------------------------
+* scripts/__init__.py
+  Module initialization file.
+  
+* scripts/generate_ledger.py
+  Helper class that simulates financial entries for merchants, outputting mock 
+  debit/credit ledger entries for PostgreSQL.
+  
+* scripts/seed_all.py
+  Orchestrates the database seeding process, triggering the MongoDB, Redis, 
+  and PostgreSQL seeding files.
+  
+* scripts/seed_mongodb.py
+  Connects to MongoDB and seeds collection data for transactions, tickets, 
+  and disputes.
+  
+* scripts/seed_postgres.py
+  Loads PostgreSQL schemas and populates the ledger table with generated mock 
+  entries.
+  
+* scripts/seed_redis.py
+  Loads JSON credential datasets and inserts merchant scopes, profiles, and 
+  admin roles into Redis keys.
+  
+* scripts/validate_seed.py
+  Verification script that queries the three databases after seeding to verify 
+  that correct dataset counts were successfully stored.
+
+------------------------------------------------------------------------
+8. TEST SUITE (`tests/`)
+------------------------------------------------------------------------
+* tests/test_cache.py
+  Tests Redis caching, verify cache hits, cache misses, and correct TTL 
+  invalidations.
+  
+* tests/test_injection_defenses.py
+  Tests input guardrails in test_project.py, ensuring prompt injection patterns 
+  are caught and blocked.
+  
+* tests/test_ledger_integrity.py
+  Tests Decimal mathematical audits on mock ledger datasets to ensure balancing 
+  violations are correctly caught.
+  
+* tests/test_memory.py
+  Tests conversation memory setting, retrieving, and clearing within Redis keys.
+  
+* tests/test_redaction.py
+  Tests regex scanning of customer fields to verify that PII is completely 
+  redacted from LLM responses.
+  
+* tests/test_scoping.py
+  Tests merchant isolation rules, checking that cross-merchant queries are 
+  blocked at both the query scanner and database levels.
+  
+* tests/test_tools.py
+  Unit tests covering individual MCP server tool behaviors and response formats.

@@ -1,0 +1,21 @@
+merchant_id,legal_name,category,city,kyc_status,risk_flag,onboarded_date,monthly_txn_limit_inr,active
+MER-1001,Kavya Electronics,Apparel,Hyderabad,VERIFIED,LOW,2024-11-04,1000000,True
+MER-1002,Nova Apparel,Grocery,Jaipur,VERIFIED,LOW,2024-12-04,5000000,True
+MER-1003,FreshCart Grocers,Food & Beverage,Pune,VERIFIED,LOW,2024-01-01,500000,True
+MER-1004,SpiceRoute Foods,Travel,Jaipur,PENDING,LOW,2024-09-07,5000000,True
+MER-1005,GoWander Travel,Education,Mumbai,PENDING,MEDIUM,2024-10-09,1000000,True
+MER-1006,BrightMind EdTech,Healthcare,Bengaluru,VERIFIED,LOW,2024-12-14,2500000,True
+MER-1007,CareWell Pharma,Digital Services,Chennai,VERIFIED,MEDIUM,2024-02-03,2500000,True
+MER-1008,PixelPay Digital,Home & Living,Delhi,VERIFIED,HIGH,2024-01-24,5000000,True
+MER-1009,Casa Living,Beauty,Surat,VERIFIED,MEDIUM,2024-02-18,2500000,True
+MER-1010,GlowUp Beauty,Electronics,Mumbai,PENDING,LOW,2024-10-07,2500000,True
+MER-1011,UrbanThreads,Apparel,Delhi,VERIFIED,LOW,2024-02-28,5000000,True
+MER-1012,QuickBite Foods,Grocery,Chennai,VERIFIED,LOW,2024-11-27,2500000,True
+MER-1013,MetroMart,Food & Beverage,Surat,VERIFIED,LOW,2024-12-22,1000000,True
+MER-1014,SafeHands Clinic,Travel,Jaipur,VERIFIED,LOW,2024-03-15,2500000,True
+MER-1015,AeroTrips,Education,Chennai,PENDING,LOW,2024-01-08,500000,True
+MER-1016,ByteBazaar,Healthcare,Chennai,REJECTED,LOW,2024-04-19,5000000,False
+MER-1017,GreenLeaf Organics,Digital Services,Hyderabad,VERIFIED,LOW,2024-07-21,2500000,True
+MER-1018,StyleHub,Home & Living,Surat,VERIFIED,LOW,2024-12-19,1000000,True
+MER-1019,EduSpark,Beauty,Mumbai,VERIFIED,MEDIUM,2024-03-17,1000000,True
+MER-1020,MediPlus,Electronics,Kolkata,PENDING,LOW,2024-11-06,5000000,True

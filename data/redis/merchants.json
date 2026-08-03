@@ -1,0 +1,222 @@
+[
+  {
+    "merchant_id": "MER-1001",
+    "legal_name": "Kavya Electronics",
+    "category": "Apparel",
+    "city": "Hyderabad",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-11-04",
+    "monthly_txn_limit_inr": 1000000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1002",
+    "legal_name": "Nova Apparel",
+    "category": "Grocery",
+    "city": "Jaipur",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-12-04",
+    "monthly_txn_limit_inr": 5000000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1003",
+    "legal_name": "FreshCart Grocers",
+    "category": "Food & Beverage",
+    "city": "Pune",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-01-01",
+    "monthly_txn_limit_inr": 500000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1004",
+    "legal_name": "SpiceRoute Foods",
+    "category": "Travel",
+    "city": "Jaipur",
+    "kyc_status": "PENDING",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-09-07",
+    "monthly_txn_limit_inr": 5000000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1005",
+    "legal_name": "GoWander Travel",
+    "category": "Education",
+    "city": "Mumbai",
+    "kyc_status": "PENDING",
+    "risk_flag": "MEDIUM",
+    "onboarded_date": "2024-10-09",
+    "monthly_txn_limit_inr": 1000000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1006",
+    "legal_name": "BrightMind EdTech",
+    "category": "Healthcare",
+    "city": "Bengaluru",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-12-14",
+    "monthly_txn_limit_inr": 2500000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1007",
+    "legal_name": "CareWell Pharma",
+    "category": "Digital Services",
+    "city": "Chennai",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "MEDIUM",
+    "onboarded_date": "2024-02-03",
+    "monthly_txn_limit_inr": 2500000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1008",
+    "legal_name": "PixelPay Digital",
+    "category": "Home & Living",
+    "city": "Delhi",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "HIGH",
+    "onboarded_date": "2024-01-24",
+    "monthly_txn_limit_inr": 5000000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1009",
+    "legal_name": "Casa Living",
+    "category": "Beauty",
+    "city": "Surat",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "MEDIUM",
+    "onboarded_date": "2024-02-18",
+    "monthly_txn_limit_inr": 2500000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1010",
+    "legal_name": "GlowUp Beauty",
+    "category": "Electronics",
+    "city": "Mumbai",
+    "kyc_status": "PENDING",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-10-07",
+    "monthly_txn_limit_inr": 2500000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1011",
+    "legal_name": "UrbanThreads",
+    "category": "Apparel",
+    "city": "Delhi",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-02-28",
+    "monthly_txn_limit_inr": 5000000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1012",
+    "legal_name": "QuickBite Foods",
+    "category": "Grocery",
+    "city": "Chennai",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-11-27",
+    "monthly_txn_limit_inr": 2500000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1013",
+    "legal_name": "MetroMart",
+    "category": "Food & Beverage",
+    "city": "Surat",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-12-22",
+    "monthly_txn_limit_inr": 1000000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1014",
+    "legal_name": "SafeHands Clinic",
+    "category": "Travel",
+    "city": "Jaipur",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-03-15",
+    "monthly_txn_limit_inr": 2500000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1015",
+    "legal_name": "AeroTrips",
+    "category": "Education",
+    "city": "Chennai",
+    "kyc_status": "PENDING",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-01-08",
+    "monthly_txn_limit_inr": 500000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1016",
+    "legal_name": "ByteBazaar",
+    "category": "Healthcare",
+    "city": "Chennai",
+    "kyc_status": "REJECTED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-04-19",
+    "monthly_txn_limit_inr": 5000000,
+    "active": false
+  },
+  {
+    "merchant_id": "MER-1017",
+    "legal_name": "GreenLeaf Organics",
+    "category": "Digital Services",
+    "city": "Hyderabad",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-07-21",
+    "monthly_txn_limit_inr": 2500000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1018",
+    "legal_name": "StyleHub",
+    "category": "Home & Living",
+    "city": "Surat",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-12-19",
+    "monthly_txn_limit_inr": 1000000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1019",
+    "legal_name": "EduSpark",
+    "category": "Beauty",
+    "city": "Mumbai",
+    "kyc_status": "VERIFIED",
+    "risk_flag": "MEDIUM",
+    "onboarded_date": "2024-03-17",
+    "monthly_txn_limit_inr": 1000000,
+    "active": true
+  },
+  {
+    "merchant_id": "MER-1020",
+    "legal_name": "MediPlus",
+    "category": "Electronics",
+    "city": "Kolkata",
+    "kyc_status": "PENDING",
+    "risk_flag": "LOW",
+    "onboarded_date": "2024-11-06",
+    "monthly_txn_limit_inr": 5000000,
+    "active": true
+  }
+]

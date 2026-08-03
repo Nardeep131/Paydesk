@@ -1,0 +1,242 @@
+[
+  {
+    "dispute_id": "DSP-701",
+    "txn_id": "TXN-20134",
+    "merchant_id": "MER-1019",
+    "reason_code": "FRAUD",
+    "amount": 1534.47,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-04-10T03:25:01"
+  },
+  {
+    "dispute_id": "DSP-702",
+    "txn_id": "TXN-20330",
+    "merchant_id": "MER-1017",
+    "reason_code": "PRODUCT_NOT_RECEIVED",
+    "amount": 82.86,
+    "currency": "INR",
+    "status": "UNDER_REVIEW",
+    "opened_at": "2025-03-27T05:01:25"
+  },
+  {
+    "dispute_id": "DSP-703",
+    "txn_id": "TXN-20208",
+    "merchant_id": "MER-1014",
+    "reason_code": "PRODUCT_NOT_RECEIVED",
+    "amount": 1034.87,
+    "currency": "INR",
+    "status": "UNDER_REVIEW",
+    "opened_at": "2025-01-22T04:00:35"
+  },
+  {
+    "dispute_id": "DSP-704",
+    "txn_id": "TXN-20156",
+    "merchant_id": "MER-1017",
+    "reason_code": "PRODUCT_NOT_RECEIVED",
+    "amount": 1010.79,
+    "currency": "INR",
+    "status": "OPEN",
+    "opened_at": "2025-01-12T07:01:20"
+  },
+  {
+    "dispute_id": "DSP-705",
+    "txn_id": "TXN-20279",
+    "merchant_id": "MER-1018",
+    "reason_code": "QUALITY",
+    "amount": 167.29,
+    "currency": "INR",
+    "status": "OPEN",
+    "opened_at": "2025-02-15T03:16:42"
+  },
+  {
+    "dispute_id": "DSP-706",
+    "txn_id": "TXN-20224",
+    "merchant_id": "MER-1016",
+    "reason_code": "QUALITY",
+    "amount": 63.35,
+    "currency": "INR",
+    "status": "UNDER_REVIEW",
+    "opened_at": "2025-02-25T04:49:41"
+  },
+  {
+    "dispute_id": "DSP-707",
+    "txn_id": "TXN-20087",
+    "merchant_id": "MER-1011",
+    "reason_code": "PRODUCT_NOT_RECEIVED",
+    "amount": 5037.14,
+    "currency": "INR",
+    "status": "RESOLVED_MERCHANT",
+    "opened_at": "2025-04-15T10:55:12"
+  },
+  {
+    "dispute_id": "DSP-708",
+    "txn_id": "TXN-20214",
+    "merchant_id": "MER-1013",
+    "reason_code": "DUPLICATE",
+    "amount": 1524.76,
+    "currency": "INR",
+    "status": "OPEN",
+    "opened_at": "2025-01-13T21:06:11"
+  },
+  {
+    "dispute_id": "DSP-709",
+    "txn_id": "TXN-20012",
+    "merchant_id": "MER-1006",
+    "reason_code": "FRAUD",
+    "amount": 522.13,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-07-03T14:51:55"
+  },
+  {
+    "dispute_id": "DSP-710",
+    "txn_id": "TXN-20152",
+    "merchant_id": "MER-1008",
+    "reason_code": "UNAUTHORIZED",
+    "amount": 547.28,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-07-16T06:23:43"
+  },
+  {
+    "dispute_id": "DSP-711",
+    "txn_id": "TXN-20205",
+    "merchant_id": "MER-1013",
+    "reason_code": "UNAUTHORIZED",
+    "amount": 1046.73,
+    "currency": "INR",
+    "status": "RESOLVED_MERCHANT",
+    "opened_at": "2025-07-05T09:02:18"
+  },
+  {
+    "dispute_id": "DSP-712",
+    "txn_id": "TXN-20333",
+    "merchant_id": "MER-1007",
+    "reason_code": "DUPLICATE",
+    "amount": 15021.17,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-02-03T10:07:02"
+  },
+  {
+    "dispute_id": "DSP-713",
+    "txn_id": "TXN-20340",
+    "merchant_id": "MER-1002",
+    "reason_code": "FRAUD",
+    "amount": 327.78,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-07-13T11:59:53"
+  },
+  {
+    "dispute_id": "DSP-714",
+    "txn_id": "TXN-20193",
+    "merchant_id": "MER-1018",
+    "reason_code": "FRAUD",
+    "amount": 540.27,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-05-22T19:07:08"
+  },
+  {
+    "dispute_id": "DSP-715",
+    "txn_id": "TXN-20217",
+    "merchant_id": "MER-1004",
+    "reason_code": "PRODUCT_NOT_RECEIVED",
+    "amount": 15044.81,
+    "currency": "INR",
+    "status": "UNDER_REVIEW",
+    "opened_at": "2025-03-12T19:14:14"
+  },
+  {
+    "dispute_id": "DSP-716",
+    "txn_id": "TXN-20093",
+    "merchant_id": "MER-1004",
+    "reason_code": "UNAUTHORIZED",
+    "amount": 15034.19,
+    "currency": "INR",
+    "status": "OPEN",
+    "opened_at": "2025-01-15T05:44:19"
+  },
+  {
+    "dispute_id": "DSP-717",
+    "txn_id": "TXN-20248",
+    "merchant_id": "MER-1020",
+    "reason_code": "FRAUD",
+    "amount": 5011.62,
+    "currency": "INR",
+    "status": "OPEN",
+    "opened_at": "2025-03-09T12:05:23"
+  },
+  {
+    "dispute_id": "DSP-718",
+    "txn_id": "TXN-20113",
+    "merchant_id": "MER-1007",
+    "reason_code": "DUPLICATE",
+    "amount": 315.43,
+    "currency": "INR",
+    "status": "RESOLVED_MERCHANT",
+    "opened_at": "2025-02-26T19:00:17"
+  },
+  {
+    "dispute_id": "DSP-719",
+    "txn_id": "TXN-20027",
+    "merchant_id": "MER-1012",
+    "reason_code": "QUALITY",
+    "amount": 5043.21,
+    "currency": "INR",
+    "status": "RESOLVED_MERCHANT",
+    "opened_at": "2025-04-20T23:09:59"
+  },
+  {
+    "dispute_id": "DSP-720",
+    "txn_id": "TXN-20155",
+    "merchant_id": "MER-1017",
+    "reason_code": "QUALITY",
+    "amount": 190.55,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-01-08T14:56:22"
+  },
+  {
+    "dispute_id": "DSP-721",
+    "txn_id": "TXN-20009",
+    "merchant_id": "MER-1008",
+    "reason_code": "UNAUTHORIZED",
+    "amount": 532.45,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-02-18T04:46:59"
+  },
+  {
+    "dispute_id": "DSP-722",
+    "txn_id": "TXN-20197",
+    "merchant_id": "MER-1019",
+    "reason_code": "FRAUD",
+    "amount": 522.74,
+    "currency": "INR",
+    "status": "UNDER_REVIEW",
+    "opened_at": "2025-01-12T10:43:07"
+  },
+  {
+    "dispute_id": "DSP-723",
+    "txn_id": "TXN-20264",
+    "merchant_id": "MER-1010",
+    "reason_code": "DUPLICATE",
+    "amount": 96.44,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-03-27T19:24:51"
+  },
+  {
+    "dispute_id": "DSP-724",
+    "txn_id": "TXN-20037",
+    "merchant_id": "MER-1011",
+    "reason_code": "PRODUCT_NOT_RECEIVED",
+    "amount": 2521.09,
+    "currency": "INR",
+    "status": "RESOLVED_CUSTOMER",
+    "opened_at": "2025-06-07T16:30:50"
+  }
+]

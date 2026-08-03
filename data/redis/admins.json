@@ -1,0 +1,59 @@
+[
+  {
+    "user_id": "AGT-01",
+    "name": "Riya Menon",
+    "role": "SUPPORT_AGENT",
+    "scopes": [
+      "txn:read",
+      "ticket:read",
+      "ticket:write"
+    ],
+    "can_view_all_merchants": true
+  },
+  {
+    "user_id": "AGT-02",
+    "name": "Karan Shah",
+    "role": "SUPPORT_AGENT",
+    "scopes": [
+      "txn:read",
+      "ticket:read",
+      "ticket:write"
+    ],
+    "can_view_all_merchants": true
+  },
+  {
+    "user_id": "AGT-03",
+    "name": "Neha Gupta",
+    "role": "SUPPORT_LEAD",
+    "scopes": [
+      "txn:read",
+      "ticket:read",
+      "ticket:write",
+      "dispute:read"
+    ],
+    "can_view_all_merchants": true
+  },
+  {
+    "user_id": "ADM-01",
+    "name": "Vikram Rao",
+    "role": "ADMIN",
+    "scopes": [
+      "txn:read",
+      "ticket:read",
+      "ticket:write",
+      "dispute:read",
+      "ledger:read"
+    ],
+    "can_view_all_merchants": true
+  },
+  {
+    "user_id": "FIN-01",
+    "name": "Anita Desai",
+    "role": "FINANCE",
+    "scopes": [
+      "txn:read",
+      "ledger:read"
+    ],
+    "can_view_all_merchants": true
+  }
+]
